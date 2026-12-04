@@ -24,6 +24,8 @@
 - **Late delivery %	:**          54.8%
 - **On-time or early %	:**      40.8%
 
+---
+
 
 ## Late % by shipping mode
 
