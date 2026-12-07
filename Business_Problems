@@ -1,1 +1,23 @@
+**Business problem:** A global retailer earns $3.97M profit, but 54.8% of its orders arrive late. 
+This project finds where the delays come from, which products and customers drive profit, and whether late delivery hurts profit.
 
+## Delivery performance
+
+- What percentage of orders arrive late?
+- What percentage arrive on time or early?
+- What is the average shipping time?
+- How many shipments are canceled?
+- Which shipping modes are late most often?
+- How do scheduled delivery days compare with actual days for each shipping mode?
+- Is lateness caused by region, market or department, or only by shipping mode?
+
+## Sales and profit
+
+- What are the total revenue, profit, profit margin, orders and units sold?
+- Which departments drive the most profit?
+- Which regions earn the most profit?
+- Which customer segments (Consumer, Corporate, Home Office) are the most profitable?
+- Which shipping modes generate the most profit?
+- Which products and categories bring in the most revenue?
+- Which markets sell the most units?
+- Does late delivery reduce profit?
